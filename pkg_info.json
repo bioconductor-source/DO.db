@@ -1,0 +1,8 @@
+{
+  "filename": "DO.db_2.9.tar.gz",
+  "maintainer": "Jiang Li <riverlee2008@gmail.com>",
+  "package": "DO.db",
+  "source_ver": "src/contrib/DO.db_2.9.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/DO.db_2.9.tar.gz",
+  "version": "2.9"
+}
